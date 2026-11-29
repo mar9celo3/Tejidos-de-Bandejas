@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+:root {
+  --yarn-cream: #f5ecd9;
+  --yarn-oat: #ebe0c9;
+  --yarn-linen: #dfd0b3;
+  --yarn-forest: #2d5a3d;
+  --yarn-sage: #5c8a67;
+  --yarn-pepper: #c83e2b;
+  --yarn-carrot: #df7724;
+  --yarn-espresso: #332419;
+  --yarn-cocoa: #5c4636;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: var(--yarn-cream);
+    color: var(--yarn-espresso);
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    user-select: none;
+    touch-action: none;
+  }
+}
+
+.font-display {
+  font-family: 'Fraunces', Georgia, serif;
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Tactile stitched felt card framing */
+.felt-panel {
+  background-color: #faf4e6;
+  border: 2px solid #cbb795;
+  box-shadow:
+    inset 0 0 0 3px #faf4e6,
+    inset 0 0 0 4.5px rgba(139, 109, 75, 0.35),
+    0 8px 20px rgba(51, 36, 25, 0.16);
+}
+
+.felt-button-primary {
+  background-color: #2d5a3d;
+  color: #faf4e6;
+  border: 2px solid #1e3f2a;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.18),
+    inset 0 -3px 0 rgba(16, 36, 23, 0.35),
+    0 6px 14px rgba(30, 63, 42, 0.28);
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), background-color 140ms ease;
+}
+
+.felt-button-primary:hover {
+  background-color: #254b33;
+  transform: translateY(-1px);
+}
+
+.felt-button-primary:active {
+  transform: translateY(1px);
+}
+
+.felt-button-secondary {
+  background-color: #f5ecd9;
+  color: #332419;
+  border: 2px solid #bfa882;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.65),
+    0 3px 8px rgba(51, 36, 25, 0.12);
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), background-color 140ms ease;
+}
+
+.felt-button-secondary:hover {
+  background-color: #efe3ca;
+  transform: translateY(-1px);
+}
+
+.felt-button-secondary:active {
+  transform: translateY(1px);
+}
+
+.stitched-dashed {
+  background-image: linear-gradient(90deg, rgba(139, 109, 75, 0.4) 50%, transparent 50%);
+  background-size: 10px 2px;
+  background-repeat: repeat-x;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

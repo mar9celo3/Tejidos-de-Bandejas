@@ -1,0 +1,8 @@
+{
+  "name": "Puesto Las LiLis — Tejido y Feria",
+  "description": "Juego web artesanal en estilo lana y crochet sobre el Puesto Las LiLis: pica porotos verdes, arma bandejas de chatsui pesadas en balanza, envuelve en papel film y ordena el mesón junto a Marcelo y Lili.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
